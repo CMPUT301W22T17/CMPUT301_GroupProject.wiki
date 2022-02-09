@@ -9,11 +9,12 @@ Welcome to the CMPUT301_GroupProject wiki!
 | Andy Le  | ale2  |
 | Brian Lu  | bdlu1  |
 | Jan Chow  | jechow  |
-| Wenhan Chen  | wenhan6  |
+| Liam Chen  | wenhan6  |
 | Muzammil Mandary  | mandary  |
 | Qilong Li  | qilong1 |
 
 # Meeting Minutes
+*[09-Feb-2022](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Meeting-2022-02-09)
 
 # Project Milestones
 
