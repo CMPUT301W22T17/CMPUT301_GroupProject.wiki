@@ -1,6 +1,6 @@
 Welcome to the CMPUT301_GroupProject wiki!
 
-[Project Problem Discription [eClass]](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439)
+[Project Problem Discription [eClass]](https://eclass.srv.ualberta.ca/mod/page/view.php?id=5825439)\n
 This page is based on the example wiki given to us
 https://github.com/CMPUT301W21T02/Kotlout
 
