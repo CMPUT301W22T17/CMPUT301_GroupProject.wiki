@@ -3,10 +3,8 @@
 * Group work as divided equally to those in attendance
 
 
+## Storyboard
+![SUPER QR](https://user-images.githubusercontent.com/74640860/153677202-bfe59267-d230-4305-b916-c613b35b9396.png)
 
-
-
-## Storyboard with what happens on click underneath
-![SUPER QR](https://user-images.githubusercontent.com/74640860/153521325-293bac23-9357-4609-8034-a89e38dfbcd1.png)
 
 
