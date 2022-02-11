@@ -28,5 +28,3 @@ This page is based on the [example wiki](https://github.com/CMPUT301W21T02/Kotlo
    * [CRC Cards](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Storyboard-CRC-Cards)
 
 # Misc
-
-# Misc
