@@ -1,6 +1,6 @@
 * Completed at 10-Feb-2022
 * Created using Figma
-* Group work as divided equally to those in attendance
+* Group work was divided equally to those in attendance
 
 
 ## Storyboard
