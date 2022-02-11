@@ -16,7 +16,7 @@ This page is based on the [example wiki](https://github.com/CMPUT301W21T02/Kotlo
 | Muzammil Mandary  | mandary  |
 | Qilong Li  | qilong1 |
 
-# Meeting Minutes
+# Official Meetings
  * [09-Feb-2022](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Meeting-2022-02-09)
 
 # Project Milestones
