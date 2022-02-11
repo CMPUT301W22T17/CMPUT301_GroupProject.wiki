@@ -21,5 +21,12 @@ This page is based on the [example wiki](https://github.com/CMPUT301W21T02/Kotlo
  * [09-Feb-2022](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Meeting-2022-02-09)
 
 # Project Milestones
+ * Part 1
+   *  [Team](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/blob/main/doc/team.txt)
+ * Part 2
+   * [Storyboard UI Mockup](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Storyboard-UI-Mockup)
+   * [CRC Cards](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Storyboard-CRC-Cards)
+
+# Misc
 
 # Misc
