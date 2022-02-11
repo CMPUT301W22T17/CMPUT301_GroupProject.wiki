@@ -29,3 +29,4 @@ These are unofficial (without TA) meetings where group members meet up to comple
 - Completed the rest of storyboard
 - CRC cards completed
 - Created this wiki page
+- Created SuperQR app
