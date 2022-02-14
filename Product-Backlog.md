@@ -1,3 +1,4 @@
+* Project Kanban board can be found [here](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/projects/1)
 * Completed at 10-Feb-2022
 * Group work was divided equally to those in attendance
 * Risk (priority) was assigned as high, medium, or low
