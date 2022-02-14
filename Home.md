@@ -24,6 +24,7 @@ This page is based on the [example wiki](https://github.com/CMPUT301W21T02/Kotlo
  * Part 1
    *  [Team](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/blob/main/doc/team.txt)
  * Part 2
+   * [Product Backlog](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Part-2-Product-Backlog)
    * [Storyboard UI Mockup](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Storyboard-UI-Mockup)
    * [CRC Cards](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Storyboard-CRC-Cards)
 
