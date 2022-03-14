@@ -14,7 +14,6 @@ This page is based on the [example wiki](https://github.com/CMPUT301W21T02/Kotlo
 | Jan Chow  | jechow  |
 | Liam Chen  | wenhan6  |
 | Muzammil Mandary  | mandary  |
-| Qilong Li  | qilong1 |
 
 # Meetings
  * [Unofficial Meetings](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Unofficial-Meetings)
