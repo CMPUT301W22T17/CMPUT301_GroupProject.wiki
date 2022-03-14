@@ -55,7 +55,7 @@ These are unofficial (without TA) meetings where group members meet up to comple
 - [x] Brian
 - [x] Liam
 - [x] Andy
-- [] Muzammil
+- [ ] Muzammil
 
 ### Tasks completed
 - Added some small tests to code
