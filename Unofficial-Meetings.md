@@ -47,3 +47,18 @@ These are unofficial (without TA) meetings where group members meet up to comple
 - Fixed errors that we were having on the app
 - Regroup as a team and understand that we are burnt-out, and should take a break from this project until the weekend.
 - Plan next meeting for Monday 14-Mar-2022 to finish UML Diagram and finish review of completed user stories.
+
+#  Monday, 14-Mar-2022
+### Attendance
+- [x] Steven
+- [x] Jan
+- [x] Brian
+- [x] Liam
+- [x] Andy
+- [] Muzammil
+
+### Tasks completed
+- Added some small tests to code
+- Finish UML
+- pushed some more code to fix bugs
+- Found that Map would not work on certain APIs on the emulator (maybe because of privacy updates to newer APIs?)
