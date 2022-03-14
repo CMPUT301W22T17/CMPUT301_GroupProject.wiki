@@ -1,5 +1,5 @@
 These are unofficial (without TA) meetings where group members meet up to complete tasks.
-#  Thursday, Feb 10, 2022
+#  Thursday, 10-Feb-2022
 ### Attendance
 - [x] Steven
 - [x] Jan
@@ -15,7 +15,7 @@ These are unofficial (without TA) meetings where group members meet up to comple
    - Need more clarifications on some aspects of the app
 - Plan next meeting for 10-Feb-2022 to finish the rest of Project Part 2
 
-#  Friday, Feb 11, 2022
+#  Friday, 11-Feb-2022
 ### Attendance
 - [x] Steven
 - [x] Jan
@@ -30,3 +30,20 @@ These are unofficial (without TA) meetings where group members meet up to comple
 - CRC cards completed
 - Created this wiki page
 - Created SuperQR app
+
+# **Many mini meetings occurred between these dates, but were not logged because we thought they were not as significant, and were generally used to pair program, troubleshoot, etc.**
+
+#  Sunday, 13-Mar-2022
+### Attendance
+- [x] Steven
+- [x] Jan
+- [x] Brian
+- [x] Liam
+- [x] Andy
+- [x] Muzammil
+
+### Tasks completed
+- Final merge before part 3 is due
+- Fixed errors that we were having on the app
+- Regroup as a team
+- Plan next meeting for Monday 14-Mar-2022 to finish UML Diagram and finish review of completed user stories.
