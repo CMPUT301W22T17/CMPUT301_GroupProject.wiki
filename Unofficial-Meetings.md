@@ -45,5 +45,5 @@ These are unofficial (without TA) meetings where group members meet up to comple
 ### Tasks completed
 - Final merge before part 3 is due
 - Fixed errors that we were having on the app
-- Regroup as a team
+- Regroup as a team and understand that we are burnt-out, and should take a break from this project until the weekend.
 - Plan next meeting for Monday 14-Mar-2022 to finish UML Diagram and finish review of completed user stories.
