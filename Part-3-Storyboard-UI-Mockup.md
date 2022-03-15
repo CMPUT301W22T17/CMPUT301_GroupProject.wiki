@@ -2,6 +2,10 @@
 * Created using Figma
 * Group work was divided equally to those in attendance
 
-
 ## Storyboard
-![SUPER QR](https://user-images.githubusercontent.com/74640860/158107620-9144238b-e0d5-486b-bb02-38626739f6d6.png)
+![SUPER QR](https://user-images.githubusercontent.com/74640860/158479205-9ab7bd36-0719-44c8-863b-af0a93dfaf47.png)
+
+
+## Storyboard with arrows
+![image](https://user-images.githubusercontent.com/74640860/158479158-055fef57-a585-4c2e-aa79-a51a9324cd36.png)
+
