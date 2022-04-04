@@ -1,4 +1,4 @@
-* Completed at 03-April-2022
+* Completed at 03-Apr-2022
 * Created using Figma
 * Group work was divided equally to those in attendance
 
