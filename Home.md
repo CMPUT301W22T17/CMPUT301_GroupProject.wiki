@@ -39,5 +39,6 @@ This page is based on the [example wiki](https://github.com/CMPUT301W21T02/Kotlo
    * [UML Diagram](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Part-3-UML-Diagram)
  * Part 4
    * [Storyboard UI Mockup](https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Part-4-Storyboard-UI-Mockup)
+   * [UML Diagram] (https://github.com/CMPUT301W22T17/CMPUT301_GroupProject/wiki/Part-4-UML-Diagram)
 
 # Misc
